@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+vaderSentiment
+scikit-learn
+scipy
+pandas
+numpy
+gunicorn
+nltk
+tweepy
+beautifulsoup4
+lxml
